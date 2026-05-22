@@ -1,0 +1,833 @@
+{
+  "users": [
+    {
+      "id": "6367be05f44eb880a4c1756d",
+      "username": "alice_test",
+      "displayName": "Alice",
+      "passwordHash": "6299b7aae3f447ff2f7eddbae9c1f2ba:93bf3822b4cb4e04b46e66851aa24bd900edfd3e92c6e0d3770229c64cc362b43360cc2af35948a6646851c0f4a0d09df724fe812e6099ea551b485960821c0e",
+      "avatarColor": "#F72585",
+      "createdAt": 1779481220208,
+      "lastSeen": 1779481220208
+    },
+    {
+      "id": "9b957c2994bf19cdb9cbb142",
+      "username": "bob_test",
+      "displayName": "Bob",
+      "passwordHash": "38af0502655d0732a3b9d97e065aeb77:8001796d8834ad4f0ac80526e56ff9387937fbcd3415f18c6b736afe3e15fb9cc01ed625aa2c60e6e8216cda84370f8826d9388286463d8ebbf9dcd01aeee780",
+      "avatarColor": "#C77DFF",
+      "createdAt": 1779481220272,
+      "lastSeen": 1779481220272
+    },
+    {
+      "id": "0f0fe612c7e0e36f9a95c2de",
+      "username": "fakinkurwa",
+      "displayName": "mercy",
+      "passwordHash": "1d3dbecda2482efb3c90ca9ed8aad870:93842f1688f0a2cb42b86f450fae8ab966b9a56c0adce1f4cd70b050a9809466781d885d4c1327e76c91c87e1096929a8a74a10e3c25862ebc358aac79fabbe0",
+      "avatarColor": "#FFB347",
+      "createdAt": 1779481435932,
+      "lastSeen": 1779481591795
+    },
+    {
+      "id": "5a2276872ffa272f912cab49",
+      "username": "fakinkurwa1",
+      "displayName": "mercy123",
+      "passwordHash": "70b43c7bcb79b747d9cc7f314f4db52b:541c1c0c03940b863f9a2459e76d202e8fd8b56abb2b99c4281f504a489c7ed48a7b1f1221ac51bea74508f6a4c69c55867192dd31488344a74a7f42a90ebd2b",
+      "avatarColor": "#F72585",
+      "createdAt": 1779481522997,
+      "lastSeen": 1779485414941
+    },
+    {
+      "id": "a61b92f5245228c8e5d494f6",
+      "username": "mercy123",
+      "displayName": "mercy123",
+      "passwordHash": "7f2fe237a0c9c5e28b0c6e4e13f8bf94:1d4e72ce87a4efff75476bbc99134b96a83295b108a5f6c22c5d5b639478da2f2daabf60b4905b49f66ae38e9504ba6413ee0ed4f69d0c60c6bb2a3585f7b301",
+      "avatarColor": "#C77DFF",
+      "createdAt": 1779481623287,
+      "lastSeen": 1779484468256
+    }
+  ],
+  "chats": [
+    {
+      "id": "307e3f2efcc3dcbd372957ca",
+      "type": "private",
+      "name": null,
+      "memberIds": [
+        "6367be05f44eb880a4c1756d",
+        "9b957c2994bf19cdb9cbb142"
+      ],
+      "createdAt": 1779481220275,
+      "lastRead": {
+        "6367be05f44eb880a4c1756d": 1779481220277
+      }
+    },
+    {
+      "id": "2107a030d5b37ad609dc9e73",
+      "type": "group",
+      "name": "Группа",
+      "memberIds": [
+        "6367be05f44eb880a4c1756d",
+        "9b957c2994bf19cdb9cbb142",
+        "0f0fe612c7e0e36f9a95c2de"
+      ],
+      "createdAt": 1779481450900,
+      "lastRead": {
+        "0f0fe612c7e0e36f9a95c2de": 1779481454699
+      }
+    },
+    {
+      "id": "63356bb130aa94fecb3b6be9",
+      "type": "private",
+      "name": null,
+      "memberIds": [
+        "5a2276872ffa272f912cab49",
+        "0f0fe612c7e0e36f9a95c2de"
+      ],
+      "createdAt": 1779481530718,
+      "lastRead": {
+        "5a2276872ffa272f912cab49": 1779482374673
+      }
+    },
+    {
+      "id": "4908f556711660fa0788a753",
+      "type": "private",
+      "name": null,
+      "memberIds": [
+        "a61b92f5245228c8e5d494f6",
+        "5a2276872ffa272f912cab49"
+      ],
+      "createdAt": 1779481630510,
+      "lastRead": {
+        "a61b92f5245228c8e5d494f6": 1779483431522,
+        "5a2276872ffa272f912cab49": 1779483421547
+      }
+    },
+    {
+      "id": "b6a169059d2dfe085e894bba",
+      "type": "group",
+      "name": "Группа",
+      "memberIds": [
+        "0f0fe612c7e0e36f9a95c2de",
+        "5a2276872ffa272f912cab49",
+        "a61b92f5245228c8e5d494f6"
+      ],
+      "createdAt": 1779481987973,
+      "lastRead": {
+        "a61b92f5245228c8e5d494f6": 1779482590703,
+        "5a2276872ffa272f912cab49": 1779482796328
+      }
+    },
+    {
+      "id": "57d19b0ff2e9a8e46b5de0b0",
+      "type": "group",
+      "name": "Группа",
+      "memberIds": [
+        "0f0fe612c7e0e36f9a95c2de",
+        "5a2276872ffa272f912cab49",
+        "a61b92f5245228c8e5d494f6"
+      ],
+      "createdAt": 1779483106230,
+      "lastRead": {
+        "a61b92f5245228c8e5d494f6": 1779483129999,
+        "5a2276872ffa272f912cab49": 1779483130004
+      }
+    },
+    {
+      "id": "52bcf399ba846783eeef3ad1",
+      "type": "private",
+      "name": null,
+      "memberIds": [
+        "a61b92f5245228c8e5d494f6",
+        "0f0fe612c7e0e36f9a95c2de"
+      ],
+      "createdAt": 1779483426838,
+      "lastRead": {
+        "a61b92f5245228c8e5d494f6": 1779483426859
+      }
+    }
+  ],
+  "messages": [
+    {
+      "id": "c593841d46a68339fb7bef08",
+      "chatId": "307e3f2efcc3dcbd372957ca",
+      "senderId": "6367be05f44eb880a4c1756d",
+      "content": "Hello Bob!",
+      "createdAt": 1779481220277
+    },
+    {
+      "id": "3874603c9edfec3f59395461",
+      "chatId": "2107a030d5b37ad609dc9e73",
+      "senderId": "0f0fe612c7e0e36f9a95c2de",
+      "content": "фак",
+      "createdAt": 1779481452781
+    },
+    {
+      "id": "cd25fe149bae566077249a76",
+      "chatId": "2107a030d5b37ad609dc9e73",
+      "senderId": "0f0fe612c7e0e36f9a95c2de",
+      "content": "пацаны",
+      "createdAt": 1779481454699
+    },
+    {
+      "id": "4a100e724b0992146de901eb",
+      "chatId": "63356bb130aa94fecb3b6be9",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "дарова",
+      "createdAt": 1779481532985
+    },
+    {
+      "id": "62439b9216a43f86af25cbbe",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "дарова",
+      "createdAt": 1779481633735
+    },
+    {
+      "id": "a9791c1719b737d8170b5e9a",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "привит",
+      "createdAt": 1779481640334
+    },
+    {
+      "id": "ee5e9e542a7024e7c3f6ecb5",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "я пидорас",
+      "createdAt": 1779481704821
+    },
+    {
+      "id": "0e6424df89d314b385a34442",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "скажи бычок",
+      "createdAt": 1779481708567
+    },
+    {
+      "id": "0d609bc3bb06462631d5531e",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "бычок",
+      "createdAt": 1779481710771
+    },
+    {
+      "id": "a00d6ed0f0b4b1026470f62d",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "твой папа тарчок",
+      "createdAt": 1779481714449
+    },
+    {
+      "id": "4197266a7c14c9c070f9419b",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "хавахахахахв",
+      "createdAt": 1779481715443
+    },
+    {
+      "id": "f428cf1a2912f29ef04cd003",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "вхавахвхаавх",
+      "createdAt": 1779481716186
+    },
+    {
+      "id": "4b1f32a18f8e9693238b720c",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "авхавхавхвахав",
+      "createdAt": 1779481716931
+    },
+    {
+      "id": "166b20cb71869265b57b0cc0",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "авхвахахвахввахавх",
+      "createdAt": 1779481717953
+    },
+    {
+      "id": "72a5e943949e33aa678be2f2",
+      "chatId": "63356bb130aa94fecb3b6be9",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "иди нахуй",
+      "createdAt": 1779481722404
+    },
+    {
+      "id": "004da09f7b00d92d2781cb98",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "привет",
+      "createdAt": 1779481870309
+    },
+    {
+      "id": "7c4d09c699fc196d709a619d",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "прiвIт",
+      "createdAt": 1779481889819
+    },
+    {
+      "id": "2f037ebfd82bf447981c011c",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "привит",
+      "createdAt": 1779481893109
+    },
+    {
+      "id": "0ff21cbf21fde9b1e741a754",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "фак",
+      "createdAt": 1779481956733
+    },
+    {
+      "id": "9111e730eeefa33904510f20",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "фв",
+      "createdAt": 1779481964530
+    },
+    {
+      "id": "52fb6235618cd93a47162e6f",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481964881
+    },
+    {
+      "id": "634a9bfd2f64681123532230",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481965082
+    },
+    {
+      "id": "b0127104ff6f8b2722158cd9",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481965291
+    },
+    {
+      "id": "88376b4ac4bdbc618c0afab8",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481965485
+    },
+    {
+      "id": "98e0899798b6ce80a7059fd8",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481965685
+    },
+    {
+      "id": "8dc0c05458d209904ca24edc",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481965882
+    },
+    {
+      "id": "9b918977235ecc1937ee7ac5",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481966077
+    },
+    {
+      "id": "93cac1afd215ce92cb486950",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481974570
+    },
+    {
+      "id": "942e68a9e0e4c12bf87f0af7",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481974835
+    },
+    {
+      "id": "1747974433773b137b75863f",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481975043
+    },
+    {
+      "id": "fdddf9c51015b95be211b9c8",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481975259
+    },
+    {
+      "id": "7a0d5101e779a7dd589be946",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481975463
+    },
+    {
+      "id": "c732dbe3009c0d20834f53ba",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481975664
+    },
+    {
+      "id": "ad4814347b156381535a68e4",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481975893
+    },
+    {
+      "id": "4e350a7e1a0eff3e5537beaf",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "фа",
+      "createdAt": 1779481976661
+    },
+    {
+      "id": "930ee8b824101d95ee969f16",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "ф",
+      "createdAt": 1779481976937
+    },
+    {
+      "id": "9686749bfc21128074c0d205",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "ф",
+      "createdAt": 1779481977130
+    },
+    {
+      "id": "8b3565bbc91a6d7fa1e1981b",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "аф",
+      "createdAt": 1779481977324
+    },
+    {
+      "id": "1695d9d5fcc3645394895ea2",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481977519
+    },
+    {
+      "id": "f475fc25c24b0018fb86af0d",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "фа",
+      "createdAt": 1779481977694
+    },
+    {
+      "id": "510dc1562f58f17a648d6a35",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "фа",
+      "createdAt": 1779481977870
+    },
+    {
+      "id": "0c933f6c194b787b5ddca6b4",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481979629
+    },
+    {
+      "id": "263f4cc9c0b0a154995efffe",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481979944
+    },
+    {
+      "id": "5a3c632c6dcaf55fcced6b98",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "а",
+      "createdAt": 1779481980150
+    },
+    {
+      "id": "9b3edb50f4b11ee32a7baf48",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "дарова пацаны",
+      "createdAt": 1779481993489
+    },
+    {
+      "id": "ac299e7940ee11feaac49a18",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "привет",
+      "createdAt": 1779481998631
+    },
+    {
+      "id": "e6b4a3d95b42bd038248a240",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "1",
+      "createdAt": 1779482007423
+    },
+    {
+      "id": "de1caa5335f4574ee9262895",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "1",
+      "createdAt": 1779482007619
+    },
+    {
+      "id": "ae2fa8de4c1828f27254ef92",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "1",
+      "createdAt": 1779482007776
+    },
+    {
+      "id": "70d17756719983e58697d828",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "1",
+      "createdAt": 1779482007924
+    },
+    {
+      "id": "abc51c4a63a84a08b63a2e58",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "1",
+      "createdAt": 1779482008071
+    },
+    {
+      "id": "a9486772993de046953ae5f7",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "1",
+      "createdAt": 1779482008217
+    },
+    {
+      "id": "606a4ccc70013520c9dd606c",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "1",
+      "createdAt": 1779482008363
+    },
+    {
+      "id": "d47dd26ab0afcfb2aa6df766",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "content": "1",
+      "createdAt": 1779482008987
+    },
+    {
+      "id": "8737183f62117c5e9bc0dd56",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "5a2276872ffa272f912cab49",
+      "content": "1",
+      "createdAt": 1779482067166
+    },
+    {
+      "id": "398b6afcfb616615118eadef",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "voice",
+      "content": "🎤 Голосовое (3с)",
+      "audioFile": "398b6afcfb616615118eadef.webm",
+      "duration": 3.309,
+      "createdAt": 1779482270557
+    },
+    {
+      "id": "61520b74ac3ee735d3bcd1aa",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "voice",
+      "content": "🎤 Голосовое (9с)",
+      "audioFile": "61520b74ac3ee735d3bcd1aa.webm",
+      "duration": 8.841,
+      "createdAt": 1779482300690
+    },
+    {
+      "id": "2ccc9d318cccc5054f1a99ac",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "нет",
+      "createdAt": 1779482314687
+    },
+    {
+      "id": "f13cfa986df0dfda31a192df",
+      "chatId": "b6a169059d2dfe085e894bba",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482377588
+    },
+    {
+      "id": "8a6d60a4d5d0b5e5a4eb8281",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482414407
+    },
+    {
+      "id": "bd91da565466ac17ca5eb12b",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482430734
+    },
+    {
+      "id": "9a20bc7454bf68d62aabe9e8",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482431290
+    },
+    {
+      "id": "b27467410973f9a791b8b136",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482431610
+    },
+    {
+      "id": "45c595c13ba8cf71e2d445bb",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482431859
+    },
+    {
+      "id": "90b735a53b6b3aa9c2de1089",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482432082
+    },
+    {
+      "id": "faa1797002ed31b9890f25f2",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482432283
+    },
+    {
+      "id": "af63c61d09f98143147230c9",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482432679
+    },
+    {
+      "id": "9760a207ff10618990af2448",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482434116
+    },
+    {
+      "id": "b5b19021971a7c8e8410d8f2",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482434422
+    },
+    {
+      "id": "7e8fa0b03c94290eaa6d6aee",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482434804
+    },
+    {
+      "id": "0d399b1eeebff317796995ff",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482435097
+    },
+    {
+      "id": "e0b1f3fedf0bcb83cb325a1a",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482435386
+    },
+    {
+      "id": "83180a08abea4a73bd88e697",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482435637
+    },
+    {
+      "id": "9fc510589994c0f3e42f1758",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482435885
+    },
+    {
+      "id": "27caba0cb05510501520ed2a",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482436157
+    },
+    {
+      "id": "37348483a4bffea99e51ec8d",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482436428
+    },
+    {
+      "id": "38e2df75c0be47c17042e051",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482437060
+    },
+    {
+      "id": "b37575b3f94b2ff2cf5c0e07",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "1",
+      "createdAt": 1779482437637
+    },
+    {
+      "id": "7b48688a440a9d1b2356b610",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "voice",
+      "content": "🎤 Голосовое (1с)",
+      "audioFile": "7b48688a440a9d1b2356b610.webm",
+      "duration": 1.433,
+      "createdAt": 1779482699423
+    },
+    {
+      "id": "0605bb3196c3e025c4242490",
+      "chatId": "57d19b0ff2e9a8e46b5de0b0",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "пидорасы",
+      "createdAt": 1779483109062
+    },
+    {
+      "id": "e92fb9ccadc784c341a1fd7c",
+      "chatId": "57d19b0ff2e9a8e46b5de0b0",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "дарова",
+      "createdAt": 1779483110165
+    },
+    {
+      "id": "7d394c6264f9cbbd874e0a16",
+      "chatId": "57d19b0ff2e9a8e46b5de0b0",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "дарова гандон",
+      "createdAt": 1779483122379
+    },
+    {
+      "id": "e0f0274c5f12a608e866e022",
+      "chatId": "57d19b0ff2e9a8e46b5de0b0",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "voice",
+      "content": "🎤 Голосовое (1с)",
+      "audioFile": "e0f0274c5f12a608e866e022.webm",
+      "duration": 1.351,
+      "createdAt": 1779483125100
+    },
+    {
+      "id": "e86e302e37da2f9e4504ca95",
+      "chatId": "57d19b0ff2e9a8e46b5de0b0",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "voice",
+      "content": "🎤 Голосовое (2с)",
+      "audioFile": "e86e302e37da2f9e4504ca95.webm",
+      "duration": 2.471,
+      "createdAt": 1779483129999
+    },
+    {
+      "id": "8ef5dbd2c307b719650309e8",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "5a2276872ffa272f912cab49",
+      "type": "text",
+      "content": "ты даун",
+      "createdAt": 1779483261017,
+      "reactions": {}
+    },
+    {
+      "id": "86c9736f34f45ba4c6a68f43",
+      "chatId": "4908f556711660fa0788a753",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "соси",
+      "createdAt": 1779483420464,
+      "reactions": {},
+      "replyToId": "8ef5dbd2c307b719650309e8"
+    },
+    {
+      "id": "a761d6be8d132f3607fbcbf2",
+      "chatId": "52bcf399ba846783eeef3ad1",
+      "senderId": "a61b92f5245228c8e5d494f6",
+      "type": "text",
+      "content": "ты даун",
+      "createdAt": 1779483426842,
+      "reactions": {},
+      "forwardedFrom": {
+        "messageId": "8ef5dbd2c307b719650309e8",
+        "fromChatId": "4908f556711660fa0788a753",
+        "fromName": "mercy123",
+        "preview": "ты даун"
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "token": "e21c32a8512632b914df8e5c",
+      "userId": "6367be05f44eb880a4c1756d",
+      "expires": 1782073220208
+    },
+    {
+      "token": "2739359e1d82e2512e9d1951",
+      "userId": "9b957c2994bf19cdb9cbb142",
+      "expires": 1782073220272
+    },
+    {
+      "token": "83b049b6a2f797dff60b9f35",
+      "userId": "5a2276872ffa272f912cab49",
+      "expires": 1782073522997
+    },
+    {
+      "token": "fd737e73f9be1c29dfcf0ccd",
+      "userId": "a61b92f5245228c8e5d494f6",
+      "expires": 1782073623287
+    }
+  ]
+}
